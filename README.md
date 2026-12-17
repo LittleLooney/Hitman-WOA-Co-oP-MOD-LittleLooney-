@@ -2,33 +2,37 @@
 
 # HITMAN World of Assassination · Looney Multiplayer
 
-**Bring a crew of 2–4 players into the same mission.**
+**Four disguises. One plan. Who’s watching the door?**
 
-Windows · Steam · Closed testing
+2–4 players · Windows · Steam · Closed testing
 
-[Game modes](#choose-your-mission) &nbsp;·&nbsp; [Freelancer](#bring-backup-to-a-showdown) &nbsp;·&nbsp; [Get started](#start-playing) &nbsp;·&nbsp; [Known issues](#known-issues) &nbsp;·&nbsp; [Report a bug](#report-a-bug)
+[Public lobbies](#find-your-kind-of-crew) &nbsp;·&nbsp; [Game modes](#choose-your-mission) &nbsp;·&nbsp; [Freelancer](#bring-backup-to-a-showdown) &nbsp;·&nbsp; [Get started](#start-playing) &nbsp;·&nbsp; [Known issues](#known-issues) &nbsp;·&nbsp; [Report a bug](#report-a-bug)
 
 </div>
 
-> **“You get the case file. I’ll handle Alexa Carlisle.”**
+**Your next co-op partner doesn’t have to be on your friends list.** Open the public lobby browser in Looney Multiplayer, pick a mission and a playstyle, and join other HITMAN players from around the world. Or create your own lobby and see who shows up.
 
-You’re upstairs in Dartmoor, dressed as the detective. One friend is out on the grounds, following the target. Another is watching the staircase. Then the fourth player’s status changes to **Being frisked**.
+Take on Story missions together or invite the crew into **your Freelancer campaign**. Everyone gets the same missions and objectives, and each guest gets a copy of the guns on your safehouse wall. You keep the originals.
 
-> **“Who gave him the briefcase?”**
-
-**Looney Multiplayer** is an unofficial co-op mod for HITMAN World of Assassination. Split the objectives, pick your own starting points and loadouts where the mission allows, and see what happens when four people try to pull off one Silent Assassin run.
-
-Or bring the crew home. Meet in the **Freelancer safehouse**, plan the next territory together, and split up to track suspects in a Showdown.
+**A few clicks get you into the game.** Looney Launcher finds HITMAN, sets up the SDK, installs the mod, and handles updates and repairs automatically.
 
 > [!IMPORTANT]
-> **Closed testing is underway.** Each player needs an approved Discord role and a matching build from Looney Launcher. Use **Watch** on GitHub to follow development. Already a tester? [Set up your first mission](#start-playing).
+> **Closed testing is underway.** Public lobbies are open to other approved testers. Each player needs the appropriate Discord role and a matching build from Looney Launcher. Use **Watch** on GitHub to follow development. Already a tester? [Set up your first mission](#start-playing).
+
+## Find your kind of crew
+
+**Going for Silent Assassin?** Look for a lobby tagged **Stealth** or **Silent Assassin**. Learning a new map? Try **Beginners Welcome**. If your idea of stealth involves a very loud distraction, there’s always **Casual**.
+
+- **Join a public lobby.** Open **Find Lobbies**, search by mission, host, or lobby name, and filter by mode and tags. Check the player count and open seats before you join. The list refreshes every 30 seconds while open, or on demand.
+- **Host your own.** Name your lobby, choose a mode, and set a limit of two to four players. Start with friends, then open the remaining seats to the community without rebuilding the party.
+- **Keep it private.** Choose friends-only or private visibility and bring your regular crew along with Steam invites or a join code.
 
 ## Choose your mission
 
 | Mode | What the crew can do | Testing status |
 | --- | --- | --- |
 | **Story** | Pick a campaign, mission, and difficulty. Go after separate targets or work different angles on the same opportunity. | Played together in testing |
-| **Freelancer** | Join the host’s safehouse, compare the campaign board, and travel to a matching territory. | Played together · Experimental |
+| **Freelancer** | Load the host’s campaign, gear up together, and work through the same missions and objectives from the safehouse to the Showdown. | Played together · Experimental |
 | **Contracts** | Find a community contract by ID, browse featured contracts, or bring a favorite. Compare access and plan your loadouts. | In development |
 | **Live Elusive Targets** | Browse active targets and ready up together. Everyone needs an available attempt and confirms Play in HITMAN. | In development |
 | **Elusive Target Arcade** | Choose a collection and open the current briefing. Everyone needs access to the same level. | Solo launch tested · Co-op verification pending |
@@ -41,20 +45,22 @@ The **v0.2.208 development catalog** lists **42 Story entries** and **19 Freelan
 
 Two suspects wear glasses. One of them is a smoker. Your partner has eyes on a meeting across the map, and you’ve just spotted a tattoo. Compare notes before either of you commits.
 
-- **Plan at the same board.** A temporary guest profile follows the host’s campaign. Compare territories, alerted locations, and objectives before leaving the safehouse.
-- **Share the gear wall.** Guests can take an eligible copy from their temporary wall while the host keeps the original. Pick it up in HITMAN to carry it on the mission. Normal loadout and loss rules still apply.
+- **One campaign for the whole crew.** Guests load the host’s active campaign through a temporary profile. Territory choices, alerted locations, targets, and all mission objectives sync across the party. Your own campaign stays separate.
+- **Everyone can bring the same favorite gun.** Each guest gets access to copies of all the guns on the host’s weapon wall. The host keeps every original. Take your copy from your temporary wall before traveling. HITMAN’s usual loadout, capacity, and loss rules still apply.
 - **Divide the suspect list.** Mark and share clues from 23 options covering appearance, habits, and meeting types. One player can shadow a suspect while another checks the other side of the map.
 - **Come back for another territory.** Regroup at the safehouse and check the next assignment. Each player controls when they travel.
 
 [Set up a Freelancer guest session](#freelancer-co-op)
 
-## Find your kind of crew
-
-**Going for Silent Assassin?** Tag the lobby **Stealth** and **Silent Assassin**. Teaching a friend their first map? Choose **Beginners Welcome**. If your group’s idea of stealth involves a very loud distraction, there’s always **Casual**.
-
-Host a public, friends-only, or private lobby. Choose the seat limit, change tags without recreating the party, or send a Steam invite or join code. **Find Lobbies** lets you search by host, mission, or lobby name and filter by mode and playstyle. See open seats before joining. The list refreshes every 30 seconds while open, or whenever you request it.
-
 ## What changes when you play together?
+
+> **“You get the case file. I’ll handle Alexa Carlisle.”**
+
+You’re upstairs in Dartmoor, dressed as the detective. One friend is out on the grounds, following the target. Another is watching the staircase. Then the fourth player’s status changes to **Being frisked**.
+
+> **“Who gave him the briefcase?”**
+
+Split the objectives, pick your own starting points and loadouts where the mission allows, and see what happens when four people try to pull off one Silent Assassin run.
 
 | In the field | What it means for your team |
 | --- | --- |
@@ -68,22 +74,13 @@ Host a public, friends-only, or private lobby. Choose the seat limit, change tag
 
 ## Start playing
 
-**Looney Launcher handles setup, signed updates, and repairs.** Once you approve setup, the launcher checks your game installation, manages the compatible SDK, and verifies the multiplayer files. Routine mod updates don’t require a manual DLL swap.
+You’ll need a Windows PC, Steam running, a supported copy of HITMAN World of Assassination with access to the mission you want to play, and Looney Launcher from the closed testing channel.
 
-### What each player needs
+1. **Sign in with Discord.** Select **Closed Testing**, confirm your game folder, and approve the initial setup.
+2. **Click Play.** Looney Launcher checks compatibility, verifies signed downloads, and repairs managed files. Leave it running while you play.
+3. **Pick a lobby.** Join a public game, accept a Steam invite, or host your own. For Story, the host picks the mission and difficulty. Each player chooses a loadout and readies up.
 
-- A Windows PC with a supported Steam installation of HITMAN World of Assassination and access to the mission you plan to play.
-- Steam running, an internet connection, and a Discord account with the appropriate Looney Mods testing role.
-- Looney Launcher from the closed testing channel.
-
-### Your first Story mission
-
-1. **Sign in.** Open Looney Launcher, sign in through Discord, and select **Closed Testing**.
-2. **Check for updates.** Confirm the game location and approve setup. Let the launcher finish its checks.
-3. **Compare versions.** Make sure everyone has the same multiplayer build. Disable any older standalone copy of the co-op mod.
-4. **Launch the game.** Each player selects **Play** in Looney Launcher. Keep the launcher running during the session.
-5. **Form your party.** The host creates a Story lobby. Friends accept a Steam invite, enter the join code, or find the public lobby in the browser.
-6. **Choose a mission.** Let everyone finish loading before you split up. For your first run, pick a map you both know well.
+Already have an older standalone copy of the co-op mod? Disable it before your first launch. For future sessions, the launcher takes care of updates.
 
 ## Freelancer co-op
 
@@ -100,6 +97,8 @@ For a shared campaign, the host plays on their chosen test campaign and the gues
 If the host changes the destination, wait for the updated plan before confirming again.
 
 ## Known issues
+
+**Crashes have been rare in our playtests**, including when loading missions, saving, and changing scenes. We’ve also returned to the menu and restarted missions together in the same session. Freelancer travel is one transition we’re still testing closely.
 
 | What you might see | What to check |
 | --- | --- |
@@ -128,7 +127,7 @@ Support code, if shown:
 
 ## About the project
 
-Looney Multiplayer is an independent, closed-source project by **Little Looney**. This repository is the public home for player documentation and testing information. Test builds are distributed through Looney Launcher.
+Looney Multiplayer is an unofficial, closed-source co-op mod for HITMAN World of Assassination created by **Little Looney**. This repository is the public home for player documentation and testing information. Test builds are distributed through Looney Launcher.
 
 Built with [ZHMModSDK](https://github.com/OrfeasZ/ZHMModSDK) by **Orfeas Zafeiris (OrfeasZ)** and contributors. Looney Mods maintains its own compatibility changes. Experimental Freelancer support uses [The Peacock Project](https://github.com/thepeacockproject/Peacock).
 
