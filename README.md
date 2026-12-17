@@ -1,28 +1,74 @@
-# Looney Multiplayer for HITMAN World of Assassination
+<div align="center">
 
-**One mission. Two plans. Somebody forgot to hide the body.**
+# HITMAN World of Assassination · Looney Multiplayer
 
-Looney Multiplayer is an unofficial co-op mod for HITMAN World of Assassination on Windows. Invite a friend through Steam, split up across a Story mission, or join the host’s Freelancer campaign and help them through a Showdown.
+**Bring a crew of 2–4 players into the same mission.**
+
+Windows · Steam · Closed testing
+
+[Game modes](#choose-your-mission) &nbsp;·&nbsp; [Freelancer](#bring-backup-to-a-showdown) &nbsp;·&nbsp; [Get started](#start-playing) &nbsp;·&nbsp; [Known issues](#known-issues) &nbsp;·&nbsp; [Report a bug](#report-a-bug)
+
+</div>
+
+> **“You get the case file. I’ll handle Alexa Carlisle.”**
+
+You’re upstairs in Dartmoor, dressed as the detective. One friend is out on the grounds, following the target. Another is watching the staircase. Then the fourth player’s status changes to **Being frisked**.
+
+> **“Who gave him the briefcase?”**
+
+**Looney Multiplayer** is an unofficial co-op mod for HITMAN World of Assassination. Split the objectives, pick your own starting points and loadouts where the mission allows, and see what happens when four people try to pull off one Silent Assassin run.
+
+Or bring the crew home. Meet in the **Freelancer safehouse**, plan the next territory together, and split up to track suspects in a Showdown.
 
 > [!IMPORTANT]
-> **Closed testing** · Each player needs an authorized Discord account and a matching build from Looney Launcher. This page is public, but access to the test builds is limited to approved testers.
+> **Closed testing is underway.** Each player needs an approved Discord role and a matching build from Looney Launcher. Use **Watch** on GitHub to follow development. Already a tester? [Set up your first mission](#start-playing).
 
-[Start playing](#start-playing) · [Freelancer co-op](#freelancer-co-op) · [Known issues](#known-issues) · [Report a bug](#report-a-bug)
+## Choose your mission
 
-## What can we do together?
+| Mode | What the crew can do | Testing status |
+| --- | --- | --- |
+| **Story** | Pick a campaign, mission, and difficulty. Go after separate targets or work different angles on the same opportunity. | Played together in testing |
+| **Freelancer** | Join the host’s safehouse, compare the campaign board, and travel to a matching territory. | Played together · Experimental |
+| **Contracts** | Find a community contract by ID, browse featured contracts, or bring a favorite. Compare access and plan your loadouts. | In development |
+| **Live Elusive Targets** | Browse active targets and ready up together. Everyone needs an available attempt and confirms Play in HITMAN. | In development |
+| **Elusive Target Arcade** | Choose a collection and open the current briefing. Everyone needs access to the same level. | Solo launch tested · Co-op verification pending |
 
-One player walks into a restricted area in disguise while the other watches the guards. When a patrol turns the corner, your partner creates a distraction. You slip through the door, finish the objective, and head for the exit. If things go sideways, you’ve got backup.
+The **v0.2.208 development catalog** lists **42 Story entries** and **19 Freelancer territories**. Story includes the trilogy, bonus missions, Patient Zero, Special Assignments, and The Sarajevo Six. Coverage varies by mission and testing channel. The catalog includes missions still awaiting a full co-op run.
 
-| Feature | How it plays |
+## Bring backup to a Showdown
+
+*Experimental Freelancer co-op · Powered by Peacock*
+
+Two suspects wear glasses. One of them is a smoker. Your partner has eyes on a meeting across the map, and you’ve just spotted a tattoo. Compare notes before either of you commits.
+
+- **Plan at the same board.** A temporary guest profile follows the host’s campaign. Compare territories, alerted locations, and objectives before leaving the safehouse.
+- **Share the gear wall.** Guests can take an eligible copy from their temporary wall while the host keeps the original. Pick it up in HITMAN to carry it on the mission. Normal loadout and loss rules still apply.
+- **Divide the suspect list.** Mark and share clues from 23 options covering appearance, habits, and meeting types. One player can shadow a suspect while another checks the other side of the map.
+- **Come back for another territory.** Regroup at the safehouse and check the next assignment. Each player controls when they travel.
+
+[Set up a Freelancer guest session](#freelancer-co-op)
+
+## Find your kind of crew
+
+**Going for Silent Assassin?** Tag the lobby **Stealth** and **Silent Assassin**. Teaching a friend their first map? Choose **Beginners Welcome**. If your group’s idea of stealth involves a very loud distraction, there’s always **Casual**.
+
+Host a public, friends-only, or private lobby. Choose the seat limit, change tags without recreating the party, or send a Steam invite or join code. **Find Lobbies** lets you search by host, mission, or lobby name and filter by mode and playstyle. See open seats before joining. The list refreshes every 30 seconds while open, or whenever you request it.
+
+## What changes when you play together?
+
+| In the field | What it means for your team |
 | --- | --- |
-| **Story co-op** | Take different routes, divide up targets, and coordinate mission objectives and extraction. |
-| **Steam lobbies** | Keep your party private with Steam invites or a join code. Browse public lobbies by mode, tags, and available player slots. Public visibility still requires test access. |
-| **Teammate actions** | Follow your partner’s movement, see their disguise and held equipment, and turn on teammate names to see what they’re doing. |
-| **Guards and civilians** | Watch NPC patrols and reactions to distractions. Both players can draw attention, so check where the guard went before making your move. |
-| **Bodies and evidence** | Coordinate knockouts, drag bodies out of sight, hide them in containers, and keep track of security cameras. |
-| **Team feedback** | Follow eliminations and reported causes in the team feed. HITMAN’s own HUD and mission results determine your Silent Assassin rating. |
+| **Teammate tracking** | Follow map markers and optional outlines. Activity labels tell you when a teammate is climbing, changing disguises, being frisked, or dragging a body. Prefer a clean HUD? Customize your own display. |
+| **Shared access** | Turn on key sharing in Party settings. A teammate who finds a supported keycard can open up a route for the rest of the crew. |
+| **Guards and civilians** | Coordinate distractions, watch investigations unfold, and time your move around a patrol. Check on your partner before you turn that sink back off. |
+| **Mission objectives** | Divide the work on supported objectives, from the New York data core to the clues in Whittleton Creek. Compare progress before heading for an exit. |
+| **Takedowns and cleanup** | See both sides of a takedown, drag a downed NPC out of sight, and use hiding spots while a teammate keeps watch. |
+| **Extraction** | Pause together, follow a teammate’s eligible exit, or turn off exit following and make your own way out. |
+| **Team debrief** | Compare elapsed time, targets, kills, and knockouts. The team feed can correct uncertain credit as more information arrives. HITMAN still determines your Silent Assassin rating. |
 
 ## Start playing
+
+**Looney Launcher handles setup, signed updates, and repairs.** Once you approve setup, the launcher checks your game installation, manages the compatible SDK, and verifies the multiplayer files. Routine mod updates don’t require a manual DLL swap.
 
 ### What each player needs
 
@@ -33,7 +79,7 @@ One player walks into a restricted area in disguise while the other watches the 
 ### Your first Story mission
 
 1. **Sign in.** Open Looney Launcher, sign in through Discord, and select **Closed Testing**.
-2. **Check for updates.** Confirm the game location and approve setup. The launcher manages the required SDK and multiplayer files, checks compatibility, and repairs missing or outdated files.
+2. **Check for updates.** Confirm the game location and approve setup. Let the launcher finish its checks.
 3. **Compare versions.** Make sure everyone has the same multiplayer build. Disable any older standalone copy of the co-op mod.
 4. **Launch the game.** Each player selects **Play** in Looney Launcher. Keep the launcher running during the session.
 5. **Form your party.** The host creates a Story lobby. Friends accept a Steam invite, enter the join code, or find the public lobby in the browser.
@@ -41,9 +87,7 @@ One player walks into a restricted area in disguise while the other watches the 
 
 ## Freelancer co-op
 
-**Experimental · Uses Peacock**
-
-Help a friend work through their campaign, from the safehouse board to the next territory. The host chooses the destination. The guest joins through a temporary Peacock profile designed to keep the host’s campaign separate from the guest’s personal progress.
+For a shared campaign, the host plays on their chosen test campaign and the guest uses a separate temporary Peacock profile.
 
 > [!WARNING]
 > Use a disposable test campaign while Freelancer is experimental. If you see a personal profile warning, different targets, or a different campaign board, stop before traveling.
@@ -67,7 +111,7 @@ If the host changes the destination, wait for the updated plan before confirming
 
 ## Report a bug
 
-If your screens disagree, **collect diagnostics on both PCs before starting another mission**. Two reports from the same moment help identify where the games diverged.
+If your screens disagree, **collect diagnostics on each affected PC before starting another mission**. Reports from the same moment help identify where the games diverged.
 
 Open **Collect Diagnostics** in Looney Launcher. Use the private reporting option if your role has access. Keep diagnostic archives, account details, and personal saves out of public issues.
 
