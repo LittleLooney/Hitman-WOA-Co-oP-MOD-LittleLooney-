@@ -23,6 +23,10 @@ Take on Story missions together or invite the crew into **your Freelancer campai
 
 ## Find your kind of crew
 
+![Public lobby browser showing missions, playstyles, open seats and Join buttons](images/lobby-browse-hd.png)
+
+*Two seats left in Santa Fortuna, or a Silent Assassin run in Paris? Pick your crew. Both screenshots show the real menu with sample lobbies from a development build.*
+
 **Going for Silent Assassin?** Look for a lobby tagged **Stealth** or **Silent Assassin**. Learning a new map? Try **Beginners Welcome**. If your idea of stealth involves a very loud distraction, there’s always **Casual**.
 
 - **Join a public lobby.** Open **Find Lobbies**, search by mission, host, or lobby name, and filter by mode and tags. Check the player count and open seats before you join. The list refreshes every 30 seconds while open, or on demand.
@@ -46,6 +50,10 @@ The **v0.2.208 development catalog** lists **42 Story entries** and **19 Freelan
 *Experimental Freelancer co-op · Powered by Peacock*
 
 Two suspects wear glasses. One of them is a smoker. Your partner has eyes on a meeting across the map, and you’ve just spotted a tattoo. Compare notes before either of you commits.
+
+![Creating a public four-player Freelancer lobby with Casual and Freelancer Campaign tags](images/lobby-freelancer.png)
+
+*The host’s view of “Weekend campaign” from the browser above. Pick Freelancer, open four seats, and tag the run so players know what to expect.*
 
 - **One campaign for the whole crew.** Guests load the host’s active campaign through a temporary profile. Territory choices, alerted locations, targets, and all mission objectives sync across the party. Your own campaign stays separate.
 - **Everyone can bring the same favorite gun.** Each guest gets access to copies of all the guns on the host’s weapon wall. The host keeps every original. Take your copy from your temporary wall before traveling. HITMAN’s usual loadout, capacity, and loss rules still apply.
