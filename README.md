@@ -6,6 +6,8 @@
 
 2–4 players · Windows · Steam · Closed testing
 
+[![Join the Looney Mods Discord](https://img.shields.io/badge/Join_our_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/rampKvFRWr)
+
 [Public lobbies](#find-your-kind-of-crew) &nbsp;·&nbsp; [Game modes](#choose-your-mission) &nbsp;·&nbsp; [Freelancer](#bring-backup-to-a-showdown) &nbsp;·&nbsp; [Get started](#start-playing) &nbsp;·&nbsp; [Known issues](#known-issues) &nbsp;·&nbsp; [Report a bug](#report-a-bug)
 
 </div>
@@ -17,7 +19,7 @@ Take on Story missions together or invite the crew into **your Freelancer campai
 **A few clicks get you into the game.** Looney Launcher finds HITMAN, sets up the SDK, installs the mod, and handles updates and repairs automatically.
 
 > [!IMPORTANT]
-> **Closed testing is underway.** Public lobbies are open to other approved testers. Each player needs the appropriate Discord role and a matching build from Looney Launcher. Use **Watch** on GitHub to follow development. Already a tester? [Set up your first mission](#start-playing).
+> **Closed testing is underway.** [Join the Looney Mods Discord](https://discord.gg/rampKvFRWr) to meet other players, follow development, and find out how to get involved in testing. Playing requires an approved tester role and a matching build from Looney Launcher, even in public lobbies. Already a tester? [Set up your first mission](#start-playing).
 
 ## Find your kind of crew
 
