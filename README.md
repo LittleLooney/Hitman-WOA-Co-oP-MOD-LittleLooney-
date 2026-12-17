@@ -8,6 +8,9 @@
 
 [![Join the Looney Mods Discord](https://img.shields.io/badge/Join_our_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/rampKvFRWr)
 
+**[▶ Watch co-op gameplay on Reddit](https://www.reddit.com/r/HiTMAN/comments/1y7eyqt/hitman_multiplayer_mod_update_contracts_silent/)**  
+*Earlier closed-test build · Contracts and Silent Assassin update*
+
 [Public lobbies](#find-your-kind-of-crew) &nbsp;·&nbsp; [Game modes](#choose-your-mission) &nbsp;·&nbsp; [Freelancer](#bring-backup-to-a-showdown) &nbsp;·&nbsp; [Get started](#start-playing) &nbsp;·&nbsp; [Known issues](#known-issues) &nbsp;·&nbsp; [Report a bug](#report-a-bug)
 
 </div>
@@ -138,6 +141,10 @@ Support code, if shown:
 ## About the project
 
 Looney Multiplayer is an unofficial, closed-source co-op mod for HITMAN World of Assassination created by **Little Looney**. This repository is the public home for player documentation and testing information. Test builds are distributed through Looney Launcher.
+
+It started with a simple idea. I wanted to play HITMAN with my girlfriend. The first milestone was [getting Player 2 onto the red carpet](https://www.reddit.com/r/HiTMAN/comments/1xbwk8u/multiplayer/). By [the next progress update](https://www.reddit.com/r/HiTMAN/comments/1xdu7zr/multiplayer_update_on_my_progress/), we could see each other move, knock out guards, and take down targets. The animations still had a mind of their own.
+
+— Little Looney
 
 Built with [ZHMModSDK](https://github.com/OrfeasZ/ZHMModSDK) by **Orfeas Zafeiris (OrfeasZ)** and contributors. Looney Mods maintains its own compatibility changes. Experimental Freelancer support uses [The Peacock Project](https://github.com/thepeacockproject/Peacock).
 
