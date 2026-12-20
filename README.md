@@ -8,10 +8,9 @@
 
 [![Join the Looney Mods Discord](https://img.shields.io/badge/Join_our_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/rampKvFRWr)
 
-[![Early co-op gameplay showing two players moving through a backstage corridor](images/coop-preview.webp)](https://www.reddit.com/r/HiTMAN/comments/1y7eyqt/hitman_multiplayer_mod_update_contracts_silent/)
+![HITMAN’s Co-op tab with Find Lobbies, Create Lobby, My Party and Co-op Settings](images/co-op-menu.webp)
 
-**[▶ Watch the full 3:17 gameplay video on Reddit](https://www.reddit.com/r/HiTMAN/comments/1y7eyqt/hitman_multiplayer_mod_update_contracts_silent/)**  
-*Early development build · Contracts and Silent Assassin update*
+*Development preview · Open the Co-op tab between Featured and Live.*
 
 [Public lobbies](#find-your-kind-of-crew) &nbsp;·&nbsp; [Game modes](#choose-your-mission) &nbsp;·&nbsp; [Freelancer](#bring-backup-to-a-showdown) &nbsp;·&nbsp; [Get started](#start-playing) &nbsp;·&nbsp; [Known issues](#known-issues) &nbsp;·&nbsp; [Report a bug](#report-a-bug)
 
@@ -28,9 +27,9 @@ Take on Story missions together or invite the crew into **your Freelancer campai
 
 ## Find your kind of crew
 
-![Public lobby browser showing missions, playstyles, open seats and Join buttons](images/lobby-browse-hd.png)
+![Create Lobby with Story, Friends only and four players selected, plus optional playstyle tags](images/create-lobby.webp)
 
-*Two seats left in Santa Fortuna, or a Silent Assassin run in Paris? Pick your crew. Both screenshots show the real menu with sample lobbies from a development build.*
+*Hosting a Story run with friends? Choose **Friends only** and set the party size to four, including yourself. Pick **Public** if you want other testers to find you.*
 
 **Going for Silent Assassin?** Look for a lobby tagged **Stealth** or **Silent Assassin**. Learning a new map? Try **Beginners Welcome**. If your idea of stealth involves a very loud distraction, there’s always **Casual**.
 
@@ -39,6 +38,11 @@ Take on Story missions together or invite the crew into **your Freelancer campai
 - **Keep it private.** Choose friends-only or private visibility and bring your regular crew along with Steam invites or a join code.
 
 ## Choose your mission
+
+Open **My Party** to browse missions. Start with **Arrival** at the ICA Facility, jump into the trilogy, or explore **Side Missions**. The **Play with Friends** panel lets you create a friends lobby, find Steam friends, or join by code.
+
+![My Party showing the Story mission browser with Arrival selected, a mission preview and Steam friend controls](images/my-party.webp)
+
 
 | Mode | What the crew can do | Testing status |
 | --- | --- | --- |
@@ -56,10 +60,6 @@ The **v0.2.208 development catalog** lists **42 Story entries** and **19 Freelan
 
 Two suspects wear glasses. One of them is a smoker. Your partner has eyes on a meeting across the map, and you’ve just spotted a tattoo. Compare notes before either of you commits.
 
-![Creating a public four-player Freelancer lobby with Casual and Freelancer Campaign tags](images/lobby-freelancer.png)
-
-*The host’s view of “Weekend campaign” from the browser above. Pick Freelancer, open four seats, and tag the run so players know what to expect.*
-
 - **One campaign for the whole crew.** Guests load the host’s active campaign through a temporary profile. Territory choices, alerted locations, targets, and all mission objectives sync across the party. Your own campaign stays separate.
 - **Everyone can bring the same favorite gun.** Each guest gets access to copies of all the guns on the host’s weapon wall. The host keeps every original. Take your copy from your temporary wall before traveling. HITMAN’s usual loadout, capacity, and loss rules still apply.
 - **Divide the suspect list.** Mark and share clues from 23 options covering appearance, habits, and meeting types. One player can shadow a suspect while another checks the other side of the map.
@@ -68,6 +68,11 @@ Two suspects wear glasses. One of them is a smoker. Your partner has eyes on a m
 [Set up a Freelancer guest session](#freelancer-co-op)
 
 ## What changes when you play together?
+
+[![Early co-op gameplay showing two players moving through a backstage corridor](images/coop-preview.webp)](https://www.reddit.com/r/HiTMAN/comments/1y7eyqt/hitman_multiplayer_mod_update_contracts_silent/)
+
+**[▶ Watch the full 3:17 gameplay video on Reddit](https://www.reddit.com/r/HiTMAN/comments/1y7eyqt/hitman_multiplayer_mod_update_contracts_silent/)**  
+*Early development build · Contracts and Silent Assassin update*
 
 > **“You get the case file. I’ll handle Alexa Carlisle.”**
 
@@ -93,7 +98,7 @@ You’ll need a Windows PC, Steam running, a supported copy of HITMAN World of A
 
 1. **Sign in with Discord.** Select **Closed Testing**, confirm your game folder, and approve the initial setup.
 2. **Click Play.** Looney Launcher checks compatibility, verifies signed downloads, and repairs managed files. Leave it running while you play.
-3. **Pick a lobby.** Join a public game, accept a Steam invite, or host your own. For Story, the host picks the mission and difficulty. Each player chooses a loadout and readies up.
+3. **Open Co-op.** Choose **Find Lobbies** to join a public game or **Create Lobby** to host. You can also accept a Steam invite. For Story, the host picks the mission and difficulty. Each player chooses a loadout and readies up.
 
 Already have an older standalone copy of the co-op mod? Disable it before your first launch. For future sessions, the launcher takes care of updates.
 
