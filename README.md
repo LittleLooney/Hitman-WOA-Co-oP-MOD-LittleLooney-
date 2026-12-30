@@ -8,6 +8,8 @@
 
 [![Join the Looney Mods Discord](https://img.shields.io/badge/Join_our_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/rampKvFRWr)
 
+**[▶ Watch the 48-second co-op preview](https://raw.githubusercontent.com/LittleLooney/Hitman-WOA-Co-oP-MOD-LittleLooney-/main/videos/Looney-Multiplayer-Wide.mp4)** · MP4 · 8 MB
+
 ![HITMAN’s Co-op tab with Find Lobbies, Create Lobby, My Party and Co-op Settings](images/co-op-menu.webp)
 
 *Development preview · Open the Co-op tab between Featured and Live.*
